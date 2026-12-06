@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AG MARKET - Buy and Sell</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- WEBSITE HEADER -->
+    <header>
+        <h1>AG MARKET</h1>
+        <p>Buy Smart. Sell Easy.</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#sell">Sell Products</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section id="home">
+        <h2>Welcome to AG MARKET</h2>
+        <p>
+            Your online marketplace for buying
+            and selling goods.
+        </p>
+    </section>
+
+    <!-- SEARCH SECTION -->
+    <section id="search">
+        <h2>Find What You Need</h2>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search for products..."
+        >
+
+        <button type="button" onclick="searchProducts()">
+            Search
+        </button>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section id="products">
+        <h2>Available Products</h2>
+
+        <div id="productList" class="product-container">
+            <!-- Products will appear here -->
+        </div>
+    </section>
+
+    <!-- SELLER SECTION -->
+    <section id="sell">
+        <h2>Advertise Your Goods</h2>
+
+        <p>Are you a seller? Upload your product here.</p>
+
+        <form id="productForm">
+
+            <label for="productName">Product Name</label>
+
+            <input
+                type="text"
+                id="productName"
+                placeholder="Enter product name"
+                required
+            >
+
+            <label for="productPrice">Product Price (₦)</label>
+
+            <input
+                type="number"
+                id="productPrice"
+                placeholder="Enter price"
+                min="1"
+                required
+            >
+
+            <label for="productDescription">
+                Product Description
+            </label>
+
+            <textarea
+                id="productDescription"
+                placeholder="Describe your product"
+                required
+            ></textarea>
+
+            <label for="productPhone">
+                Seller Contact Number
+            </label>
+
+            <input
+                type="tel"
+                id="productPhone"
+                placeholder="Enter contact number"
+                required
+            >
+
+            <label for="productImage">
+                Upload Product Photo
+            </label>
+
+            <input
+                type="file"
+                id="productImage"
+                accept="image/*"
+                required
+            >
+
+            <button type="submit">
+                Advertise Product
+            </button>
+
+        </form>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+        <h2>About AG MARKET</h2>
+
+        <p>
+            AG MARKET connects buyers and sellers   
+            in one convenient marketplace.
+        </p>
+
+        <p>Buy Smart. Sell Easy.</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            &copy; 2026 AG MARKET.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+    <!-- CONNECT JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
